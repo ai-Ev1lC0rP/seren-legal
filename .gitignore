@@ -1,0 +1,10 @@
+# Installed locally for formatting. Not part of the static site.
+node_modules/
+
+# npm cache
+.npm/
+
+# Secrets
+.env
+.env.*
+!.env.example
