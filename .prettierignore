@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Lockfiles
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lock
+bun.lockb
+npm-shrinkwrap.json
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+coverage/
+
+# Caches
+.cache/
+.parcel-cache/
+.turbo/
+.npm/
+*.tsbuildinfo
+
+# Vendored
+vendor/
+third_party/
+vendored/
+
+# Generated and minified
+*.min.js
+*.min.css
+*.min.html
+*.map
+*.bundle.js
+
+# Binary assets and design files
+assets/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ico
+*.svg
+*.woff
+*.woff2
+favicon.ico

@@ -1,0 +1,12 @@
+{
+  "name": "seren-legal",
+  "private": true,
+  "description": "Dev-only formatting tools. GitHub Pages serves the static HTML and CSS in this repository as-is; these scripts are not part of the site build or hosting.",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
